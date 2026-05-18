@@ -1,0 +1,88 @@
+iso3c,country,audit_tier,source,source_priority,n_years
+ATG,Antigua and Barbuda,A_direct_core,WDI,1,26
+ATG,Antigua and Barbuda,B_institutional_compilation,IMF_WEO,10,19
+ARG,Argentina,A_direct_core,WDI,1,7
+ARG,Argentina,B_institutional_compilation,IMF_WEO,10,17
+ARG,Argentina,C_official_proxy,INDEC_IPC_GBA,8,18
+ARG,Argentina,C_official_proxy,CABA_IPC,9,3
+ABW,Aruba,A_direct_core,WDI,1,35
+ABW,Aruba,B_institutional_compilation,IMF_WEO,10,5
+ABW,Aruba,C_official_proxy,NA_LEEWARD_CPI,30,5
+BHS,"Bahamas, The",A_direct_core,WDI,1,45
+BRB,Barbados,A_direct_core,WDI,1,42
+BRB,Barbados,B_institutional_compilation,IMF_WEO,10,3
+BLZ,Belize,A_direct_core,WDI,1,44
+BLZ,Belize,B_institutional_compilation,IMF_WEO,10,1
+BMU,Bermuda,A_local_official,BERMUDA_DOS,8,24
+BMU,Bermuda,B_institutional_compilation,ILOSTAT_BMU,12,20
+BMU,Bermuda,B_institutional_compilation,UNSYB_ILO_CPI_DERIVED,16,1
+BOL,Bolivia,A_direct_core,WDI,1,45
+BRA,Brazil,A_direct_core,WDI,1,44
+BRA,Brazil,B_institutional_compilation,IMF_WEO,10,1
+VGB,British Virgin Islands,A_local_official,BVI_CSO,8,14
+VGB,British Virgin Islands,A_local_official,BVI_DPU,8,4
+VGB,British Virgin Islands,B_institutional_compilation,ECLAC_BVI,11,2
+VGB,British Virgin Islands,B_institutional_compilation,ILOSTAT_VGB,12,22
+VGB,British Virgin Islands,B_institutional_compilation,UNSYB_ILO_CPI_DERIVED,16,1
+VGB,British Virgin Islands,D_secondary_or_projection,BVI_MOF_PROJ,25,1
+VGB,British Virgin Islands,E_last_resort_proxy,ILOSTAT_VGB_BRIDGE,70,1
+CAN,Canada,A_direct_core,WDI,1,45
+CYM,Cayman Islands,A_direct_core,WDI,1,7
+CYM,Cayman Islands,A_local_official,ESO_CAYMAN,8,23
+CYM,Cayman Islands,B_institutional_compilation,ILOSTAT_CYM,12,15
+CHL,Chile,A_direct_core,WDI,1,45
+COL,Colombia,A_direct_core,WDI,1,45
+CRI,Costa Rica,A_direct_core,WDI,1,45
+CUB,Cuba,A_local_official,ONEI_CUB,9,2
+CUB,Cuba,B_institutional_compilation,CEPALSTAT_CUB,11,14
+CUB,Cuba,B_institutional_compilation,ILOSTAT_CUB,12,8
+CUB,Cuba,C_academic_estimate,IPS_VIDAL_CUB,18,11
+CUB,Cuba,E_last_resort_proxy,WB_GDP_DEFLATOR_PROXY_CUB,60,10
+CUW,Curacao,A_direct_core,WDI,1,19
+CUW,Curacao,A_local_official,CBS_CURACAO,8,26
+DMA,Dominica,A_direct_core,WDI,1,44
+DMA,Dominica,B_institutional_compilation,IMF_WEO,10,1
+DOM,Dominican Republic,A_direct_core,WDI,1,45
+ECU,Ecuador,A_direct_core,WDI,1,45
+SLV,El Salvador,A_direct_core,WDI,1,45
+GRD,Grenada,A_direct_core,WDI,1,45
+GTM,Guatemala,A_direct_core,WDI,1,45
+GUY,Guyana,A_direct_core,WDI,1,30
+GUY,Guyana,B_institutional_compilation,IMF_WEO,10,15
+HTI,Haiti,A_direct_core,WDI,1,45
+HND,Honduras,A_direct_core,WDI,1,45
+JAM,Jamaica,A_direct_core,WDI,1,45
+MEX,Mexico,A_direct_core,WDI,1,45
+NIC,Nicaragua,A_direct_core,WDI,1,25
+NIC,Nicaragua,B_institutional_compilation,IMF_WEO,10,20
+PAN,Panama,A_direct_core,WDI,1,45
+PRY,Paraguay,A_direct_core,WDI,1,45
+PER,Peru,A_direct_core,WDI,1,45
+PRI,Puerto Rico (US),A_local_official,PR_DTRH_CPI,7,45
+SXM,Sint Maarten (Dutch part),A_direct_core,WDI,1,12
+SXM,Sint Maarten (Dutch part),A_local_official,STAT_SXM,8,17
+SXM,Sint Maarten (Dutch part),A_local_official,STAT_SXM,30,16
+KNA,St. Kitts and Nevis,A_direct_core,WDI,1,44
+KNA,St. Kitts and Nevis,B_institutional_compilation,IMF_WEO,10,1
+LCA,St. Lucia,A_direct_core,WDI,1,45
+MAF,St. Martin (French part),C_official_proxy,INSEE_GLP_PROXY_MAF,35,28
+MAF,St. Martin (French part),C_official_proxy,WB_FRA_PROXY_MAF,50,17
+VCT,St. Vincent and the Grenadines,A_direct_core,WDI,1,45
+SUR,Suriname,A_direct_core,WDI,1,43
+SUR,Suriname,B_institutional_compilation,IMF_WEO,10,2
+TTO,Trinidad and Tobago,A_direct_core,WDI,1,45
+TCA,Turks and Caicos Islands,A_local_official,TCI_STATS,8,19
+TCA,Turks and Caicos Islands,A_local_official,TCI_STATS_PRELIM,25,1
+TCA,Turks and Caicos Islands,B_institutional_compilation,ECLAC_TCI,11,4
+TCA,Turks and Caicos Islands,B_institutional_compilation,UN_TCI,17,1
+TCA,Turks and Caicos Islands,B_institutional_historical,CDB_TCI,10,1
+TCA,Turks and Caicos Islands,B_institutional_historical,CDB_TCI,17,1
+TCA,Turks and Caicos Islands,D_secondary_or_projection,CIA_FACTBOOK_TCI,40,2
+TCA,Turks and Caicos Islands,E_last_resort_proxy,WB_USA_PROXY_TCI,70,16
+USA,United States,A_direct_core,WDI,1,45
+URY,Uruguay,A_direct_core,WDI,1,45
+VEN,"Venezuela, RB",A_direct_core,WDI,1,8
+VEN,"Venezuela, RB",B_institutional_compilation,IMF_WEO,10,37
+VIR,Virgin Islands (U.S.),A_local_official,USVI_BER_CPI,7,5
+VIR,Virgin Islands (U.S.),A_local_official,USVI_BER_HIST_CPI,9,17
+VIR,Virgin Islands (U.S.),C_official_proxy,WDI_USA_proxy,90,23

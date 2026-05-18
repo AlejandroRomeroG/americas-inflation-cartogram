@@ -1,0 +1,13 @@
+iso3c,country,source,source_priority,audit_tier,n,years
+VGB,British Virgin Islands,ILOSTAT_VGB_BRIDGE,70,E_last_resort_proxy,1,1985-1985
+TCA,Turks and Caicos Islands,WB_USA_PROXY_TCI,70,E_last_resort_proxy,16,1980-1999
+CUB,Cuba,WB_GDP_DEFLATOR_PROXY_CUB,60,E_last_resort_proxy,10,1980-1989
+TCA,Turks and Caicos Islands,CIA_FACTBOOK_TCI,40,D_secondary_or_projection,2,1995-1997
+VGB,British Virgin Islands,BVI_MOF_PROJ,25,D_secondary_or_projection,1,2024-2024
+VIR,Virgin Islands (U.S.),WDI_USA_proxy,90,C_official_proxy,23,1980-2009
+MAF,St. Martin (French part),WB_FRA_PROXY_MAF,50,C_official_proxy,17,1980-1996
+MAF,St. Martin (French part),INSEE_GLP_PROXY_MAF,35,C_official_proxy,28,1997-2024
+ABW,Aruba,NA_LEEWARD_CPI,30,C_official_proxy,5,1980-1984
+ARG,Argentina,CABA_IPC,9,C_official_proxy,3,2014-2016
+ARG,Argentina,INDEC_IPC_GBA,8,C_official_proxy,18,1980-1997
+CUB,Cuba,IPS_VIDAL_CUB,18,C_academic_estimate,11,1990-2000

@@ -1,0 +1,34 @@
+Package: inflationAmericasCartogram
+Type: Project
+Title: Inflation Cartogram of the Americas
+Version: 0.1.0
+Authors@R: person("Ale", "Romero", role = c("aut", "cre"))
+Description: Reproducible data and rendering workflow for an animated
+    inflation cartogram of the Americas, 1980-2024.
+License: file LICENSE
+Encoding: UTF-8
+Imports:
+    cartogram,
+    countrycode,
+    dplyr,
+    forcats,
+    gganimate,
+    ggplot2,
+    gifski,
+    janitor,
+    jsonlite,
+    lubridate,
+    pdftools,
+    purrr,
+    readr,
+    readxl,
+    rnaturalearth,
+    scales,
+    sf,
+    stringr,
+    tibble,
+    tidyr,
+    tidyverse,
+    transformr,
+    viridis,
+    WDI

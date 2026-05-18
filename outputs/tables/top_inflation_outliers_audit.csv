@@ -1,0 +1,51 @@
+iso3c,country,year,inflation,source,audit_tier
+VEN,"Venezuela, RB",2018,65374.082,IMF_WEO,B_institutional_compilation
+VEN,"Venezuela, RB",2019,19906.024,IMF_WEO,B_institutional_compilation
+NIC,Nicaragua,1987,13109.5,IMF_WEO,B_institutional_compilation
+BOL,Bolivia,1985,11749.6396321438,WDI,A_direct_core
+PER,Peru,1990,7481.66361124526,WDI,A_direct_core
+NIC,Nicaragua,1989,7428.7,IMF_WEO,B_institutional_compilation
+NIC,Nicaragua,1988,4775.2,IMF_WEO,B_institutional_compilation
+PER,Peru,1989,3398.67901005332,WDI,A_direct_core
+ARG,Argentina,1989,3079.4541245058763,INDEC_IPC_GBA,C_official_proxy
+NIC,Nicaragua,1990,3004.1,IMF_WEO,B_institutional_compilation
+BRA,Brazil,1990,2947.732772483,WDI,A_direct_core
+VEN,"Venezuela, RB",2020,2355.147,IMF_WEO,B_institutional_compilation
+ARG,Argentina,1990,2313.9627895408635,INDEC_IPC_GBA,C_official_proxy
+BRA,Brazil,1994,2075.88839757325,WDI,A_direct_core
+BRA,Brazil,1993,1927.38079016026,WDI,A_direct_core
+VEN,"Venezuela, RB",2021,1588.513,IMF_WEO,B_institutional_compilation
+BRA,Brazil,1989,1430.7237251472,WDI,A_direct_core
+BOL,Bolivia,1984,1281.34994174486,WDI,A_direct_core
+BRA,Brazil,1992,951.962053052818,WDI,A_direct_core
+NIC,Nicaragua,1986,885.2,IMF_WEO,B_institutional_compilation
+ARG,Argentina,1985,672.1812969481439,INDEC_IPC_GBA,C_official_proxy
+PER,Peru,1988,667.019328585961,WDI,A_direct_core
+BRA,Brazil,1988,629.114509120897,WDI,A_direct_core
+ARG,Argentina,1984,626.7332999287953,INDEC_IPC_GBA,C_official_proxy
+NIC,Nicaragua,1985,571.4,IMF_WEO,B_institutional_compilation
+VEN,"Venezuela, RB",2017,438.117,IMF_WEO,B_institutional_compilation
+BRA,Brazil,1991,432.786661926461,WDI,A_direct_core
+PER,Peru,1991,409.530166622023,WDI,A_direct_core
+SUR,Suriname,1994,368.478068706267,WDI,A_direct_core
+ARG,Argentina,1983,343.79986345459866,INDEC_IPC_GBA,C_official_proxy
+ARG,Argentina,1988,342.953833000855,INDEC_IPC_GBA,C_official_proxy
+VEN,"Venezuela, RB",2023,337.458,IMF_WEO,B_institutional_compilation
+BOL,Bolivia,1986,276.335967563202,WDI,A_direct_core
+BOL,Bolivia,1983,275.586283560362,WDI,A_direct_core
+VEN,"Venezuela, RB",2016,254.948534781816,WDI,A_direct_core
+SUR,Suriname,1995,235.558815073605,WDI,A_direct_core
+BRA,Brazil,1987,228.336162575513,WDI,A_direct_core
+BRA,Brazil,1985,225.989665211895,WDI,A_direct_core
+ARG,Argentina,2024,219.883929014578,WDI,A_direct_core
+BRA,Brazil,1984,192.121733132051,WDI,A_direct_core
+VEN,"Venezuela, RB",2022,186.542,IMF_WEO,B_institutional_compilation
+CUB,Cuba,1993,183,IPS_VIDAL_CUB,C_academic_estimate
+ARG,Argentina,1991,171.6716994434724,INDEC_IPC_GBA,C_official_proxy
+ARG,Argentina,1982,164.77940644788092,INDEC_IPC_GBA,C_official_proxy
+PER,Peru,1985,163.399505243688,WDI,A_direct_core
+BRA,Brazil,1986,147.142826237604,WDI,A_direct_core
+SUR,Suriname,1993,143.51155848349,WDI,A_direct_core
+NIC,Nicaragua,1984,141.3,IMF_WEO,B_institutional_compilation
+BRA,Brazil,1983,135.027682230473,WDI,A_direct_core
+ARG,Argentina,2023,133.488935594175,WDI,A_direct_core

@@ -1,0 +1,46 @@
+country,iso3c,first_year,last_year,non_missing_years
+"Bahamas, The",BHS,1980,2024,45
+Bolivia,BOL,1980,2024,45
+Canada,CAN,1980,2024,45
+Chile,CHL,1980,2024,45
+Colombia,COL,1980,2024,45
+Costa Rica,CRI,1980,2024,45
+Dominican Republic,DOM,1980,2024,45
+Ecuador,ECU,1980,2024,45
+El Salvador,SLV,1980,2024,45
+Grenada,GRD,1980,2024,45
+Guatemala,GTM,1980,2024,45
+Haiti,HTI,1980,2024,45
+Honduras,HND,1980,2024,45
+Jamaica,JAM,1980,2024,45
+Mexico,MEX,1980,2024,45
+Panama,PAN,1980,2024,45
+Paraguay,PRY,1980,2024,45
+Peru,PER,1980,2024,45
+St. Lucia,LCA,1980,2024,45
+St. Vincent and the Grenadines,VCT,1980,2024,45
+Trinidad and Tobago,TTO,1980,2024,45
+United States,USA,1980,2024,45
+Uruguay,URY,1980,2024,45
+Belize,BLZ,1981,2024,44
+Brazil,BRA,1981,2024,44
+Dominica,DMA,1981,2024,44
+St. Kitts and Nevis,KNA,1980,2023,44
+Suriname,SUR,1980,2024,43
+Barbados,BRB,1980,2024,42
+Aruba,ABW,1985,2019,35
+Guyana,GUY,1995,2024,30
+Antigua and Barbuda,ATG,1999,2024,26
+Nicaragua,NIC,2000,2024,25
+Curacao,CUW,2001,2019,19
+Sint Maarten (Dutch part),SXM,2006,2017,12
+"Venezuela, RB",VEN,2009,2016,8
+Argentina,ARG,2018,2024,7
+Cayman Islands,CYM,2010,2016,7
+Bermuda,BMU,NA,NA,0
+British Virgin Islands,VGB,NA,NA,0
+Cuba,CUB,NA,NA,0
+Puerto Rico (US),PRI,NA,NA,0
+St. Martin (French part),MAF,NA,NA,0
+Turks and Caicos Islands,TCA,NA,NA,0
+Virgin Islands (U.S.),VIR,NA,NA,0

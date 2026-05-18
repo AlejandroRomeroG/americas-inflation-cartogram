@@ -1,0 +1,2 @@
+year,inflation,source,source_priority,source_dataset,source_indicator,source_url,source_note
+1985,1.424,ILOSTAT_VGB_BRIDGE,70,"Bridge estimate from adjacent ILOSTAT CPI annual rates","Linear bridge between 1984 and 1986 annual CPI rates",https://rplumber.ilo.org/data/indicator?id=CPI_ACPI_COI_RT_A&format=.csv.gz,"Last-resort bridge estimate for the only remaining BVI gap: midpoint between official ILOSTAT 1984 rate 1.064 and 1986 rate 1.784; 1985 appears omitted during CPI base transition and should be replaced if official publication is found"

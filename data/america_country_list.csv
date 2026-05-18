@@ -1,0 +1,46 @@
+iso3c,country,region,income_level,lending_type
+ABW,Aruba,Latin America & Caribbean,High income,Not classified
+ARG,Argentina,Latin America & Caribbean,Upper middle income,IBRD
+ATG,Antigua and Barbuda,Latin America & Caribbean,High income,IBRD
+BHS,"Bahamas, The",Latin America & Caribbean,High income,Not classified
+BLZ,Belize,Latin America & Caribbean,Upper middle income,Blend
+BMU,Bermuda,North America,High income,Not classified
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,IBRD
+BRA,Brazil,Latin America & Caribbean,Upper middle income,IBRD
+BRB,Barbados,Latin America & Caribbean,High income,IBRD
+CAN,Canada,North America,High income,Not classified
+CHL,Chile,Latin America & Caribbean,High income,IBRD
+COL,Colombia,Latin America & Caribbean,Upper middle income,IBRD
+CRI,Costa Rica,Latin America & Caribbean,Upper middle income,IBRD
+CUB,Cuba,Latin America & Caribbean,Upper middle income,Not classified
+CUW,Curacao,Latin America & Caribbean,High income,Not classified
+CYM,Cayman Islands,Latin America & Caribbean,High income,Not classified
+DMA,Dominica,Latin America & Caribbean,Upper middle income,Blend
+DOM,Dominican Republic,Latin America & Caribbean,Upper middle income,IBRD
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,IBRD
+GRD,Grenada,Latin America & Caribbean,Upper middle income,Blend
+GTM,Guatemala,Latin America & Caribbean,Upper middle income,IBRD
+GUY,Guyana,Latin America & Caribbean,High income,IDA
+HND,Honduras,Latin America & Caribbean,Lower middle income,IDA
+HTI,Haiti,Latin America & Caribbean,Lower middle income,IDA
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,IBRD
+KNA,St. Kitts and Nevis,Latin America & Caribbean,High income,IBRD
+LCA,St. Lucia,Latin America & Caribbean,Upper middle income,Blend
+MAF,St. Martin (French part),Latin America & Caribbean,High income,Not classified
+MEX,Mexico,Latin America & Caribbean,Upper middle income,IBRD
+NIC,Nicaragua,Latin America & Caribbean,Lower middle income,IDA
+PAN,Panama,Latin America & Caribbean,High income,IBRD
+PER,Peru,Latin America & Caribbean,Upper middle income,IBRD
+PRI,Puerto Rico,Latin America & Caribbean,High income,Not classified
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,IBRD
+SLV,El Salvador,Latin America & Caribbean,Upper middle income,IBRD
+SUR,Suriname,Latin America & Caribbean,Upper middle income,Blend
+SXM,Sint Maarten (Dutch part),Latin America & Caribbean,High income,Not classified
+TCA,Turks and Caicos Islands,Latin America & Caribbean,High income,Not classified
+TTO,Trinidad and Tobago,Latin America & Caribbean,High income,IBRD
+URY,Uruguay,Latin America & Caribbean,High income,IBRD
+USA,United States,North America,High income,Not classified
+VCT,St. Vincent and the Grenadines,Latin America & Caribbean,Upper middle income,Blend
+VEN,"Venezuela, RB",Latin America & Caribbean,Not classified,IBRD
+VGB,British Virgin Islands,Latin America & Caribbean,High income,Not classified
+VIR,Virgin Islands (U.S.),Latin America & Caribbean,High income,Not classified
